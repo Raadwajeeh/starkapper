@@ -1,87 +1,47 @@
-# 🌐 Professional Business Website
+# Star Kapper
 
-A modern, responsive business website designed to present services, packages, projects, and contact options in a clean and professional way.  
-This website is built to create trust, clearly explain services, and convert visitors into clients.
+One-page website for Star Kapper, a barbershop in Assen, the Netherlands.
 
----
+**Live:** <https://starkapper.nl>
 
-## 🚀 Project Overview
+![Home page of the Star Kapper website](docs/screenshot.webp)
 
-This project represents a small digital company / freelance business website that offers multiple services such as web development, design, and digital solutions.
+## Features
 
-The website focuses on:
-- Clear service explanations
-- Professional package presentation
-- Strong visual structure
-- Easy contact via WhatsApp or Email
-- Clean and scalable front-end code
+- Services with prices, gallery, reviews, opening hours and route
+- Contact by phone or WhatsApp
+- Dutch, English and Arabic language switcher
+- Responsive layout with a mobile menu
+- SEO: meta description, Open Graph tags, sitemap and web manifest
 
----
+## Tech stack
 
-## 🧩 Pages & Sections
+HTML, CSS and JavaScript, without a framework or build step
 
-- **Home (One Page)**
-  - Hero section
-  - Service overview
-  - Packages preview
-  - Call to action
+## Run locally
 
-- **Services**
-  - Detailed explanation per service
-  - Packages displayed at the end of each section
+```bash
+git clone https://github.com/Raadwajeeh/starkapper.git
+cd starkapper
+python -m http.server 8000
+```
 
-- **Projects**
-  - Visual project cards
-  - Clean layout with large images
-  - Professional presentation of work
+Open <http://localhost:8000>.
 
-- **About Us**
-  - Business introduction
-  - Vision and values
-  - Trust-building content
+## Project structure
 
-- **Contact**
-  - Smart contact form
-  - Toggle between WhatsApp and Email
-  - Social media links
-
----
-
-## 🎨 Design & UI/UX
-
-- Fully responsive (mobile, tablet, desktop)
-- Card-based layout
-- Smooth hover and transition effects
-- Clean typography and spacing
-- User-focused navigation
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Tailwind CSS / Bootstrap
-- Responsive design principles
-
----
-
-## 📂 Project Structure
-
-```plaintext
-/
+```text
+starkapper/
 ├── index.html
-├── services.html
-├── projects.html
-├── about.html
-├── contact.html
 ├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── fonts/
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-└── README.md
+│   ├── css/style.css
+│   ├── js/app.js        Menu, translations and WhatsApp form
+│   └── img/
+├── robots.txt
+├── sitemap.xml
+└── site.webmanifest
+```
+
+## Rights
+
+The name, logo and photos belong to Star Kapper and may not be reused.
